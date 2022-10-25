@@ -1,0 +1,1 @@
+Her kunne det være fint hvis vi kunne få skruet et ER-diagram sammen.
